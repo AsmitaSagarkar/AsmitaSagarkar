@@ -79,8 +79,3 @@
 
 ---
 
-### 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/38BDF8/AsmitaSagarkar" alt="AsmitaSagarkar's GitHub Contributions" />
-</p>
