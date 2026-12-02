@@ -73,9 +73,9 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[Open Banking API](https://github.com/AsmitaSagarkar/openbanking)** | End-to-end Open Banking backend implementing consent flows, account aggregation, payment initiation, and idempotency. | `Java` `Spring Boot` `PostgreSQL` `Kafka` `Docker` |
+| **[Open Banking API](https://github.com/AsmitaSagarkar/openbanking)** | End-to-end Open Banking backend implementing consent flows, account aggregation, payment initiation, and idempotency. | `Java` `Spring Boot` `PostgreSQL` |
 | **[Naukri Update Scheduler](https://github.com/AsmitaSagarkar/Naukri-Update-Scheduler)** | Automated profile & resume freshness pipeline powered by headless browser automation and scheduled CI workflows. | `Python` `Selenium` `GitHub Actions` |
-| **[Movie Pulse](https://github.com/AsmitaSagarkar)** | Responsive movie discovery application featuring user authentication and real-time catalog search. | `React` `Tailwind CSS` `REST API` |
+| **[Spndo](https://spndo.app)** | Full-stack personal finance and expense management platform with JWT auth, analytics, and multi-account tracking. | `Next.js` `TypeScript` `Fastify` `Prisma` `PostgreSQL` |
 
 ---
 
